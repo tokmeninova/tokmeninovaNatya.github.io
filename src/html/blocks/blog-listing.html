@@ -1,0 +1,43 @@
+
+<section id="blog" class="listing @@class">
+    <h2 class="listing__title section-title">
+        Блог
+    </h2>
+
+    <div class="listing__article-list">
+        <!-- prettier-ignore -->
+        @@loop('article-card.html', [
+            {
+                "class": "listing__article-card",
+                "img": "assets/images/photo.jpg",
+                "alt": "Фотосессия",
+                "title": "Фотосессия в стенах Театра драмы",
+                "descr": "Организовывая фотосессию для локального бренда одежды, мы смогли воплотить все пожелания заказчика.",
+                "time": "26.11.2021",
+                "datetime": "2021-11-26T00:00"
+            },
+            {
+                "class": "listing__article-card",
+                "img": "assets/images/VR.png",
+                "alt": "Виртуальная реальность",
+                "title": "Выставка VR в Томске",
+                "descr": "Знакомимся с технологиями виртуальной реальности и современными интерактивными выставками.",
+                "time": "05.11.2021",
+                "datetime": "2021-11-05T00:00"
+            },
+            {
+                "class": "listing__article-card",
+                "img": "assets/images/rocking.png",
+                "alt": "Музыкальное мероприятие",
+                "title": "Музыкальный вечер в LENNI ART",
+                "descr": "Рассказываем о музыке, творческих встречах и интересных событиях нашего арт-пространства.",
+                "time": "15.11.2021",
+                "datetime": "2021-11-15T00:00"
+            }
+        ])
+    </div>
+
+    <a href="#" class="listing__link link">
+        Смотреть все
+    </a>
+</section>

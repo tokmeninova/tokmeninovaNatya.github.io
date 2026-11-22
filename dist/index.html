@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Lenni Art</title>
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body class="body">
+  <header class="page-header">
+    <div class="page-header_container">
+      <img src=assets/images/logo.jpg alt="Логотип LEPI ART" width="120" />
+      <nav class="page-header_nav">
+        <a class="page-header-link" href="#events">Мероприятия</a>
+        <a class="page-header-link" href="#blog">Блог</a>
+        <a class="page-header-link" href="#about"> О нас</a>
+        <a class="page-header-link" href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="page-header_right-block">
+        <a class="page-header_user-link" href="Login"> Войти </a>
+      </div>
+    </div>
+
+  </header>
+
+
+  <main class="main">
+    <div class="home">
+      <header class=" main_header">
+        <h1 class="header_title">АРТ-ПРОСТРАНСТВО </h1>
+        <img class="page-header_logo" src="assets/images/LENNI.jpg" alt="LENNI" />
+        <p class="paragraph_header"> Для людей, горящих сердцем и делом
+          место для настоящего</p>
+      </header>
+
+      <section class="offers_home_offers">
+        <h2 class="offers_title ">Я хочу</h2>
+        <div class="offers_btns">
+          <a class="offers_btn btn btn--red" href="events.html">Провести мероприятие </a>
+          <a class="offers_btn btn" href="rent">Стать арендатором </a>
+        </div>
+      </section>
+
+      <section id="about" class="about home_about">
+        <h2 class="about_section-title section-title">О нас</h2>
+        <div>
+          <h3 class="about_container"> Проект «Millennials»</h3>
+          <img class="page-about_logo" src="assets/images/pic.jpg" alt="Pic project" width="120" />
+          <img class="page-about_logo_2" src="assets/images/pic2.jpg" alt="Pic project" width="120" />
+          <img class="page-about_logo_3" src="assets/images/pic.png" alt="Pic project" width="120" />
+        </div>
+      </section>
+
+      <section id="events" class="upcoming home_upcoming">
+        <class="upcoming_container">
+          <div class="upcoming_container"></div>
+          <h2 class="upcoming_section-title section-title">Мероприятия</h2>
+
+          <div class="listing__events-list">
+            <!-- prettier-ignore -->
+
+            <article class="event-card listing__event-card">
+              <a href="#" class="event-card__link">
+                <picture class="event-card__picture">
+                  <img src="assets/images/Nirvana.png" alt="Nirvana" class="event-card__img" />
+                </picture>
+
+                <h4 class="event-card__title">Собираемся и слушаем альбом Nirvana</h4>
+
+                <p class="event-card__description">
+                  Это третий альбом группы, выпущенный после смерти Курта Кобейна и первый, содержащий студийный материал.
+                </p>
+
+                <time datetime="2022-12-07T18:00" class="event-card__time">
+                  07.12.2022 | начало 18.00
+                </time>
+              </a>
+            </article>
+
+
+            <!-- prettier-ignore -->
+
+            <article class="event-card listing__event-card">
+              <a href="#" class="event-card__link">
+                <picture class="event-card__picture">
+                  <img src="assets/images/stuff.png" alt="HowStuffWorks" class="event-card__img" />
+                </picture>
+
+                <h4 class="event-card__title">Есть тема, нужно обсудить с HowStuffWorks</h4>
+
+                <p class="event-card__description">
+                  Один из самых популярных подкастов в мире. В нём авторы объясняют, как устроены разные вещи.
+                </p>
+
+                <time datetime="2022-12-14T18:30" class="event-card__time">
+                  14.12.2022 | начало 18.30
+                </time>
+              </a>
+            </article>
+
+
+            <!-- prettier-ignore -->
+
+            <article class="event-card listing__event-card">
+              <a href="#" class="event-card__link">
+                <picture class="event-card__picture">
+                  <img src="assets/images/Sade.png" alt="Sade" class="event-card__img" />
+                </picture>
+
+                <h4 class="event-card__title">Вечер | The Best of Sade</h4>
+
+                <p class="event-card__description">
+                  Музыка группы сочетает элементы соула, джаза, ритм-блюза и фанка.
+                </p>
+
+                <time datetime="2026-12-16T20:00" class="event-card__time">
+                  16.12.2026 | начало 20.00
+                </time>
+              </a>
+            </article>
+
+          </div>
+    </div>
+    </section>
+
+    <!-- Листинг статей блога -->
+    <!-- prettier-ignore -->
+
+    <section id="blog" class="listing home__listing">
+      <h2 class="listing__title section-title">
+        Блог
+      </h2>
+
+      <div class="listing__article-list">
+        <!-- prettier-ignore -->
+        <article class="article-card listing__article-card">
+          <a href="#" class="article-card__link">
+            <picture class="article-card__picture">
+              <img src="assets/images/photo.jpg" alt="Фотосессия" class="article-card__img" />
+            </picture>
+          </a>
+
+          <div class="article-card__info">
+            <time datetime="2021-11-26T00:00" class="article-card__time">26.11.2021</time>
+            <a href="#" class="article-card__title-link">
+              <h4 class="article-card__title">Фотосессия в стенах Театра драмы</h4>
+              <div class="article-card__arrow arrow">
+                <svg class="arrow__icon" width="92" height="62">
+                  <use xlink:href="assets/icons/symbols.svg#arrow"></use>
+                </svg>
+              </div>
+            </a>
+
+            <p class="article-card__description">Организовывая фотосессию для локального бренда одежды, мы смогли воплотить все пожелания заказчика.</p>
+          </div>
+        </article>
+        <article class="article-card listing__article-card">
+          <a href="#" class="article-card__link">
+            <picture class="article-card__picture">
+              <img src="assets/images/VR.png" alt="Виртуальная реальность" class="article-card__img" />
+            </picture>
+          </a>
+
+          <div class="article-card__info">
+            <time datetime="2021-11-05T00:00" class="article-card__time">05.11.2021</time>
+            <a href="#" class="article-card__title-link">
+              <h4 class="article-card__title">Выставка VR в Томске</h4>
+              <div class="article-card__arrow arrow">
+                <svg class="arrow__icon" width="92" height="62">
+                  <use xlink:href="assets/icons/symbols.svg#arrow"></use>
+                </svg>
+              </div>
+            </a>
+
+            <p class="article-card__description">Знакомимся с технологиями виртуальной реальности и современными интерактивными выставками.</p>
+          </div>
+        </article>
+        <article class="article-card listing__article-card">
+          <a href="#" class="article-card__link">
+            <picture class="article-card__picture">
+              <img src="assets/images/rocking.png" alt="Музыкальное мероприятие" class="article-card__img" />
+            </picture>
+          </a>
+
+          <div class="article-card__info">
+            <time datetime="2021-11-15T00:00" class="article-card__time">15.11.2021</time>
+            <a href="#" class="article-card__title-link">
+              <h4 class="article-card__title">Музыкальный вечер в LENNI ART</h4>
+              <div class="article-card__arrow arrow">
+                <svg class="arrow__icon" width="92" height="62">
+                  <use xlink:href="assets/icons/symbols.svg#arrow"></use>
+                </svg>
+              </div>
+            </a>
+
+            <p class="article-card__description">Рассказываем о музыке, творческих встречах и интересных событиях нашего арт-пространства.</p>
+          </div>
+        </article>
+      </div>
+
+      <a href="#" class="listing__link link">
+        Смотреть все
+      </a>
+    </section>
+
+
+    <section id="contacts" class="contacts home_contacts">
+      <div class="contacts_container">
+        <h2 class="contacts_section-title section_title">Контакты</h2>
+        <p> Адреса и контактная информация </p>
+      </div>
+    </section>
+    </div>
+  </main>
+
+
+  <footer class="page-footer">
+    <div class="top_container-footer">
+      <div class="footer_menu">
+        <p class="paragraph_footer_1">Календарь мероприятий</p>
+        <p class="paragraph_footer_2">Провести мероприятие</p>
+        <p class="paragraph_footer_3">Стать арендатором</p>
+        <p class="paragraph_footer_4">Наши проекты</p>
+        <p class="paragraph_footer_5">Контакты</p>
+      </div>
+
+      <div class="footer_subscriptions">
+        <p class="paragraph_footer">
+          Подпишись и будь в курсе происходящего
+        </p>
+      </div>
+    </div>
+
+    <div class="bottom_container-footer">
+      <div class="footer_legal">
+        <p class="paragraph_footer_6">
+          © Millennials 2025
+        </p>
+      </div>
+
+      <div class="container-footer_cookies">
+        <p class="paragraph_footer_7">
+          Политика конфиденциальности
+        </p>
+        <p class="paragraph_footer_8">
+          Cookies
+        </p>
+      </div>
+
+      <div class="footer_social">
+        <img class="footer_logo" src="assets/images/vk.jpg" alt="ВКонтакте" width="120" />
+        <img class="footer_logo_2" src="assets/images/max.jpg" alt="MAX" width="120" />
+      </div>
+
+      <div class="footer_credits">
+        <p class="paragraph_footer_9">
+          Создание и продвижение
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>

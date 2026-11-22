@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+    @@include('blocks/head.html')
+
+    <body class="body">
+        @@include('blocks/page-header.html')
+
+        <main class="main">
+            <div class = "home"> 
+                <header class=" main_header"> 
+                    <h1 class="header_title">АРТ-ПРОСТРАНСТВО </h1>
+                    <img class="page-header_logo" src="assets/images/LENNI.jpg" alt="LENNI"  />
+                    <p class="paragraph_header"> Для людей, горящих сердцем и делом
+                         место для настоящего</p>
+                </header>
+
+                <section class="offers_home_offers"> 
+                    <h2 class ="offers_title ">Я хочу</h2>
+                    <div class = "offers_btns">
+                        <a class = "offers_btn btn btn--red" href = "events.html">Провести мероприятие </a>
+                        <a class = "offers_btn btn" href = "rent">Стать арендатором </a>
+                    </div>
+                </section>
+  
+                <section id="about" class="about home_about">
+                    <h2 class="about_section-title section-title">О нас</h2>
+                    <div>
+                        <h3 class="about_container"> Проект «Millennials»</h3>
+                        <img class="page-about_logo" src="assets/images/pic.jpg" alt="Pic project" width="120" />
+                        <img class="page-about_logo_2" src="assets/images/pic2.jpg" alt="Pic project" width="120" />
+                        <img class="page-about_logo_3" src="assets/images/pic.png" alt="Pic project" width="120" />
+                    </div>
+                </section>
+
+                <section id="events" class="upcoming home_upcoming">
+                    <class="upcoming_container">
+                        <div class="upcoming_container"></div>
+                            <h2 class="upcoming_section-title section-title">Мероприятия</h2>
+
+                            <div class="listing__events-list">
+                                <!-- prettier-ignore -->
+                                @@include('blocks/event-card.html', {
+                                    "class": "listing__event-card",
+                                    "img": "assets/images/Nirvana.png",
+                                    "alt": "Nirvana",
+                                    "title": "Собираемся и слушаем альбом Nirvana",
+                                    "descr": "Это третий альбом группы, выпущенный после смерти Курта Кобейна и первый, содержащий студийный материал.",
+                                    "time": "07.12.2022 | начало 18.00",
+                                    "datetime": "2022-12-07T18:00"
+                                })
+
+                                <!-- prettier-ignore -->
+                                @@include('blocks/event-card.html', {
+                                    "class": "listing__event-card",
+                                    "img": "assets/images/stuff.png",
+                                    "alt": "HowStuffWorks",
+                                    "title": "Есть тема, нужно обсудить с HowStuffWorks",
+                                    "descr": "Один из самых популярных подкастов в мире. В нём авторы объясняют, как устроены разные вещи.",
+                                    "time": "14.12.2022 | начало 18.30",
+                                    "datetime": "2022-12-14T18:30"
+                                })
+
+                                <!-- prettier-ignore -->
+                                @@include('blocks/event-card.html', {
+                                    "class": "listing__event-card",
+                                    "img": "assets/images/Sade.png",
+                                    "alt": "Sade",
+                                    "title": "Вечер | The Best of Sade",
+                                    "descr": "Музыка группы сочетает элементы соула, джаза, ритм-блюза и фанка.",
+                                    "time": "16.12.2026 | начало 20.00",
+                                    "datetime": "2026-12-16T20:00"
+                                })
+                            </div>  
+                        </div>  
+                </section>
+
+                <!-- Листинг статей блога -->
+                <!-- prettier-ignore -->
+                @@include('blocks/blog-listing.html', {
+                    "class": "home__listing"
+                })
+
+                <section id="contacts" class="contacts home_contacts">
+                    <div class="contacts_container"> 
+                        <h2 class="contacts_section-title section_title">Контакты</h2>
+                        <p> Адреса и контактная информация </p>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        @@include('blocks/page-footer.html')
+    </body>
+</html>
