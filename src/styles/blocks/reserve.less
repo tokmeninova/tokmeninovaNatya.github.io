@@ -1,0 +1,229 @@
+.reserve {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 405px calc(100% - 405px);
+    grid-template-areas:
+        "checks scheme"
+        "order legend";
+    align-items: start;
+    width: 100%;
+    max-width: 1334px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+    &__checks {
+        grid-area: checks;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    &__section-title {
+        margin: 0 0 25px;
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 25px;
+    }
+
+    &__check {
+        margin-bottom: 10px;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    &__scheme {
+        grid-area: scheme;
+        min-width: 0;
+        margin-left: 11%;
+    }
+
+    &__scheme-container {
+        width: 100%;
+    }
+
+    &__scheme-title {
+        box-sizing: border-box;
+        width: 162px;
+        margin: 0 auto 40px;
+        padding: 5px 15px;
+        background-color: @black;
+        color: @white;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 22px;
+        text-align: center;
+    }
+
+    &__scheme-wrapper {
+    position: relative;
+    width: 100%;
+    padding: 0;
+}
+
+    &__scene {
+    display: block;
+    position: static;
+    width: 100%;
+    height: auto;
+}
+
+    &__order {
+        grid-area: order;
+        display: flex;
+        flex-direction: column;
+        margin-top: 65px;
+    }
+
+    &__tickets-list {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__tickets {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        margin-bottom: 15px;
+        font-size: 16px;
+        line-height: 22px;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    &__qty {
+        &::after {
+            content: " " attr(data-caption) " | "
+                     attr(data-price) " ₽";
+        }
+    }
+
+    &__sum {
+        font-weight: 400;
+
+        &::after {
+            content: attr(data-currency);
+            margin-left: 4px;
+            font-size: 0.95em;
+        }
+    }
+
+    &__total {
+        margin-top: 25px;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 27px;
+        text-align: center;
+
+        &::before {
+            content: attr(data-caption);
+            margin-right: 30px;
+        }
+
+        &::after {
+            content: attr(data-currency);
+            margin-left: 4px;
+            font-size: 0.95em;
+        }
+    }
+
+    &__submit {
+        width: 100%;
+        margin-top: 50px;
+        padding: 15px 20px;
+        border: 1px solid @red;
+        background-color: @red;
+        color: @white;
+        font-weight: 400;
+
+        &:hover {
+            background-color: @red_dark;
+            border-color: @red_dark;
+            color: @white;
+        }
+    }
+
+    &__legend {
+        grid-area: legend;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        margin-top: 65px;
+        margin-left: 11%;
+    }
+
+    &__legend-title {
+        margin: 30px 0 25px;
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 25px;
+    }
+
+    &__legend-item {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        margin-bottom: 15px;
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    &__legend-mark {
+        display: block;
+        flex-shrink: 0;
+        width: 24px;
+        height: 24px;
+        margin-right: 12px;
+
+        &--red {
+            background-color: @red_dark;
+        }
+
+        &--black {
+            background-color: @black;
+        }
+    }
+    &__legend-circles {
+    position: relative;
+    display: block;
+    flex-shrink: 0;
+    width: 36px;
+    height: 24px;
+    margin-right: 20px;
+    }
+
+    &__legend-circle-black {
+        position: absolute;
+        box-sizing: border-box;
+        top: 0;
+        left: 0;
+        width: 24px;
+        height: 24px;
+        border: 1px solid @black;
+        border-radius: 50%;
+    }
+
+    &__legend-circle-red {
+        position: absolute;
+        box-sizing: border-box;
+        top: 0;
+        left: 12px;
+        width: 24px;
+        height: 24px;
+        border: 1px solid @red;
+        border-radius: 50%;
+    }
+
+    &__legend-circle-disabled {
+        display: block;
+        flex-shrink: 0;
+        width: 24px;
+        height: 24px;
+        margin-right: 20px;
+        border-radius: 50%;
+        background-color: @gray_dark;
+    }
+}

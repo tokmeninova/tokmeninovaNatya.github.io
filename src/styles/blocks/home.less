@@ -1,0 +1,47 @@
+.home {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0 0 80px;
+
+    &__listing {
+        .container();
+
+        margin-bottom: 95px;
+    }
+
+    &_upcoming {
+        .listing__events-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 0;
+        }
+
+        .listing__event-card {
+            width: calc((100% - 60px) / 3);
+            min-width: 0;
+            margin: 0;
+        }
+    }
+}
+
+.main_header {
+    width: 100%;
+    margin: 100px auto 130px;
+    text-align: center;
+}
+
+.header_title {
+    max-width: 518px;
+    width: 100%;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.paragraph_header {
+    max-width: 990px;
+    width: 100%;
+    margin: 70px auto 0;
+    padding: 0 20px;
+    text-align: center;
+}

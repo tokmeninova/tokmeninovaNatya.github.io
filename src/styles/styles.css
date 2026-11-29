@@ -145,19 +145,25 @@ img {
 }
 
 .reserve {
+    box-sizing: border-box;
     display: grid;
     gap: 65px 11%;
     grid-template-columns: 405px calc(89% - 405px);
     grid-template-areas:
-    "checks scheme"
-    "order legend";
+        "checks scheme"
+        "order legend";
     width: 100%;
+    max-width: 1334px;
+    margin: 0 auto;
+    padding: 0 20px;
 }
 
 .reserve__checks {
     grid-area: checks;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
 }
-
 .reserve__scheme {
     grid-area: scheme;
 }
@@ -170,12 +176,7 @@ img {
     grid-area: legend;
 }
 
-.reserve > div {
-    box-sizing: border-box;
-    padding: 10px;
-    background-color: coral;
-    text-align: center;
-} 
+
 
 .home {
     box-sizing: border-box;
@@ -658,4 +659,90 @@ img {
     width: calc((100% - 60px) / 3);
     min-width: 0;
     margin: 0;
+}
+
+
+.reserve__section-title {
+    margin: 0 0 25px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 25px;
+}
+
+.reserve__check {
+    margin-bottom: 15px;
+}
+
+.check {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #1f1e1e;
+    cursor: pointer;
+}
+
+.check__input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.check__mark {
+    box-sizing: border-box;
+    position: relative;
+    display: block;
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    border: 1px solid #1f1e1e;
+}
+
+.check__mark::after {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 8px;
+    width: 5px;
+    height: 10px;
+    border-right: 2px solid #ffffff;
+    border-bottom: 2px solid #ffffff;
+    transform: rotate(45deg);
+    opacity: 0;
+}
+
+.check__input:checked ~ .check__mark {
+    background-color: #1f1e1e;
+}
+
+.check__input:checked ~ .check__mark::after {
+    opacity: 1;
+}
+
+.check__input:focus-visible ~ .check__mark {
+    outline: 2px solid #1f1e1e;
+    outline-offset: 3px;
+}
+
+.check__label {
+    font-size: 16px;
+    line-height: 22px;
+}
+
+.check--red {
+    color: #bc3324;
+}
+
+.check--red .check__mark {
+    border-color: #bc3324;
+}
+
+.check--red .check__input:checked ~ .check__mark {
+    background-color: #bc3324;
+}
+
+.check--disabled {
+    pointer-events: none;
+    opacity: 0.5;
 }

@@ -1,0 +1,42 @@
+.listing {
+    .container();
+
+    display: flex;
+    flex-direction: column;
+
+    &__events-list {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0 -29px -120px;
+    }
+
+    &__event-card {
+        width: calc(33.3333% - 58px);
+        margin: 0 29px 120px;
+    }
+
+    &__article-list {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        margin-top: 50px;
+    }
+
+    &__article-card {
+        width: 100%;
+    }
+
+    &__link {
+        display: block;
+        align-self: flex-end;
+        margin-top: 40px;
+        color: @black;
+        font-size: 16px;
+        font-weight: 400;
+        text-decoration: none;
+
+        &:hover {
+            color: @red;
+        }
+    }
+}
