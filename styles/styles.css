@@ -1,26 +1,39 @@
 
 html,
 body {
-    width: 100%; 
+    width: 100%;
     margin: 0;
     padding: 0;
-    }
+}
+
 .body {
     box-sizing: border-box;
     position: relative;
     display: flex;
     flex-direction: column;
-    min-width: 680px;
+    width: 100%;
+    min-width: 320px;
     min-height: 100vh;
-    color: #1F1E1E;
+    color: #1f1e1e;
     font-family: "Open Sans", sans-serif;
     font-size: 16px;
     font-weight: 400;
     font-style: normal;
     line-height: 1.375;
-
+    padding-top: 147px;
 }
 
+@media (max-width: 1659px) {
+    .body {
+        padding-top: 111px;
+    }
+}
+
+@media (max-width: 767px) {
+    .body {
+        padding-top: 70px;
+    }
+}
 img {
     display: block;
     max-width: 100%;

@@ -3,26 +3,62 @@
 
 <head>
   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lenni Art</title>
   <link rel="stylesheet" href="styles/styles.css">
 </head>
 
 <body class="body">
+
   <header class="page-header">
-    <div class="page-header_container">
-      <img src=assets/images/logo.jpg alt="Логотип LEPI ART" width="120" />
-      <nav class="page-header_nav">
-        <a class="page-header-link" href="#events">Мероприятия</a>
-        <a class="page-header-link" href="#blog">Блог</a>
-        <a class="page-header-link" href="#about"> О нас</a>
-        <a class="page-header-link" href="#contacts">Контакты</a>
+    <div class="page-header__container">
+
+      <img class="page-header__logo" src="assets/images/logo.jpg" alt="Логотип LENNI ART" />
+
+      <nav class="page-header__nav">
+
+        <a class="page-header__nav-link" href="#events">Мероприятия</a>
+        <a class="page-header__nav-link" href="#blog"> Блог</a>
+        <a class="page-header__nav-link" href="#about">О нас</a>
+        <a class="page-header__nav-link" href="#contacts">Контакты</a>
+        <div class="page-header__nav-user">
+
+          <a href="#" class="page-header__nav-user-link">Александр С.</a>
+          <a href="#" aria-label="Выйти">
+
+            <svg class="page-header__nav-logout-icon" width="24" height="24">
+              <use xlink:href="assets/icons/symbols.svg#door"></use>
+            </svg>
+
+          </a>
+
+        </div>
+
       </nav>
 
-      <div class="page-header_right-block">
-        <a class="page-header_user-link" href="Login"> Войти </a>
-      </div>
-    </div>
 
+      <div class="page-header__right-block">
+
+        <a href="#" class="page-header__user-btn" aria-label="Войти">
+          Войти
+
+          <svg class="page-header__user-icon" width="21" height="18" viewBox="0 0 21 18" xmlns="http://www.w3.org/2000/svg">
+
+            <circle cx="8" cy="5.5" r="4" stroke="currentColor" stroke-width="2" fill="none" />
+
+            <path d="M1 17 A7 7 0 0 1 15 17" stroke="currentColor" stroke-width="2" fill="none" />
+
+            <path d="M15 8 L17 10 L20 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+          </svg>
+        </a>
+
+        <button type="button" class="page-header__nav-toggle" aria-label="Открыть меню">
+        </button>
+
+      </div>
+
+
+    </div>
   </header>
 
 

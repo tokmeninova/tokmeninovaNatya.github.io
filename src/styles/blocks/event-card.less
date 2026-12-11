@@ -1,9 +1,26 @@
 .event-card {
-    display: flex;
-    width: 406px;
-    max-width: 100%;
-    min-width: 280px;
+    &__title {
+        display: flex;
+        width: 406px;
+        max-width: 100%;
+        min-width: 280px;
+    @media @bw1660 {
+        margin: 0 0 10px;
+    }
 
+    @media @bw1340 {
+      min-height: 54px;
+      font-size: 20px;
+      line-height: 27px;
+    }
+    
+    @media @bw768 {
+      min-height: 44px;
+      font-size: 16px;
+      line-height: 22px;
+    }
+}
+    
     &__link {
         display: flex;
         flex-direction: column;
@@ -55,6 +72,10 @@
         margin: 0 0 auto;
         font-size: 16px;
         line-height: 22px;
+        @media @bw1020 {
+        font-size: 14px;
+        line-height: 19px;
+        }
     }
 
     &__time {

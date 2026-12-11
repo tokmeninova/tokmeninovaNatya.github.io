@@ -1,7 +1,16 @@
 .upcoming {
-    .container();
+    box-sizing: border-box;
+    width: 100%;
+    max-width: @container_width;
+    margin: 0 auto 100px;
 
-    margin-bottom: 100px;
+    @media @bw1020 {
+        margin-bottom: 80px;
+    }
+
+    @media @bw768 {
+        margin-bottom: 60px;
+    }
 
     &_container {
         width: 100%;
@@ -18,5 +27,24 @@
         height: auto;
         margin-right: 2%;
         vertical-align: top;
+    }
+}
+.upcoming {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: @container_width;
+    margin: 0 auto 100px;
+    padding: 0;
+
+    @media @bw1020 {
+        margin-bottom: 80px;
+    }
+
+    @media @bw768 {
+        margin-bottom: 60px;
+    }
+
+    &_container {
+        width: 100%;
     }
 }

@@ -14,7 +14,7 @@ html {
     position: relative;
     display: flex;
     flex-direction: column;
-    min-width: 680px;
+    min-width: 320px;
     min-height: 100vh;
     color: @black;
     font-family: @font1;
@@ -25,6 +25,15 @@ html {
     padding-top: 147px;
     overflow-x: hidden;
     overflow-y: auto;
+    padding-top: 147px;
+
+    @media @bw1660 {
+        padding-top: 111px;
+    }
+
+    @media @bw768 {
+        padding-top: 70px;
+    }
 }
 
 .main {

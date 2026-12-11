@@ -29,6 +29,14 @@
     width: 100%;
     margin: 100px auto 130px;
     text-align: center;
+
+    @media @bw1020 {
+        margin: 80px auto 100px;
+    }
+
+    @media @bw768 {
+        margin: 60px auto 60px;
+    }
 }
 
 .header_title {
@@ -36,12 +44,26 @@
     width: 100%;
     margin: 0 auto 40px;
     text-align: center;
+
+    @media @bw768 {
+        padding: 0 20px;
+        margin-bottom: 30px;
+        font-size: 16px;
+        line-height: 22px;
+    }
 }
 
 .paragraph_header {
+    box-sizing: border-box;
     max-width: 990px;
     width: 100%;
     margin: 70px auto 0;
     padding: 0 20px;
     text-align: center;
+
+    @media @bw768 {
+        margin-top: 30px;
+        font-size: 14px;
+        line-height: 19px;
+    }
 }
