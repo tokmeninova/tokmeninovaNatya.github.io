@@ -587,7 +587,7 @@ textarea:focus::placeholder {
   text-align: center;
   text-transform: uppercase;
 }
-.event-card__title {
+.event-card {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -703,6 +703,8 @@ textarea:focus::placeholder {
      object-fit: cover;
 }
 .article-card__info {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
   position: relative;
   display: -webkit-box;
   display: -ms-flexbox;
@@ -715,7 +717,7 @@ textarea:focus::placeholder {
       -ms-flex: 1;
           flex: 1;
   min-width: 0;
-  padding-right: 55px;
+  padding-right: 110px;
 }
 .article-card__time {
   font-size: 14px;
@@ -725,6 +727,9 @@ textarea:focus::placeholder {
 .article-card__title-link {
   color: inherit;
   text-decoration: none;
+}
+.article-card__title-link:hover {
+  color: #bc3324;
 }
 .article-card__title {
   margin: 0 0 20px;
@@ -736,10 +741,11 @@ textarea:focus::placeholder {
   font-size: 16px;
   line-height: 1.6;
 }
-.article-card__arrow {
+.article-card__arrow.arrow {
   position: absolute;
   right: 0;
   bottom: 15px;
+  left: auto;
   top: auto;
   -webkit-transform: none;
       -ms-transform: none;
@@ -750,7 +756,8 @@ textarea:focus::placeholder {
           box-sizing: border-box;
   width: 100%;
   max-width: 1414px;
-  margin: 0 auto;
+  margin-left: auto;
+  margin-right: auto;
   padding-left: 40px;
   padding-right: 40px;
   display: -webkit-box;
@@ -820,9 +827,10 @@ textarea:focus::placeholder {
   -webkit-box-sizing: border-box;
           box-sizing: border-box;
   width: 100%;
+  max-width: 1334px;
   min-width: 0;
   margin: 0 auto;
-  padding: 0 40px;
+  padding: 0;
   gap: 65px 11%;
   grid-template-columns: 405px minmax(0, 1fr);
   grid-template-areas: "checks scheme" "order legend";
@@ -872,6 +880,7 @@ textarea:focus::placeholder {
           align-items: center;
   width: 100%;
   max-width: 780px;
+  min-width: 0;
   margin: 0 auto;
 }
 .reserve__scheme-title {
@@ -891,8 +900,16 @@ textarea:focus::placeholder {
 .reserve__scheme-wrapper {
   position: relative;
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
   margin: 0 auto;
   padding: 0;
+}
+.reserve__scheme-wrapper svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
 }
 .reserve__scene {
   display: block;
@@ -1089,7 +1106,8 @@ textarea:focus::placeholder {
           box-sizing: border-box;
   width: 100%;
   max-width: 1414px;
-  margin: 0 auto;
+  margin-left: auto;
+  margin-right: auto;
   padding-left: 40px;
   padding-right: 40px;
   margin-bottom: 100px;
@@ -1137,7 +1155,8 @@ textarea:focus::placeholder {
           box-sizing: border-box;
   width: 100%;
   max-width: 1414px;
-  margin: 0 auto;
+  margin-left: auto;
+  margin-right: auto;
   padding-left: 40px;
   padding-right: 40px;
   margin-bottom: 100px;
@@ -1192,7 +1211,8 @@ textarea:focus::placeholder {
           box-sizing: border-box;
   width: 100%;
   max-width: 1414px;
-  margin: 0 auto;
+  margin-left: auto;
+  margin-right: auto;
   padding-left: 40px;
   padding-right: 40px;
   margin-bottom: 100px;
@@ -1208,7 +1228,8 @@ textarea:focus::placeholder {
           box-sizing: border-box;
   width: 100%;
   max-width: 1414px;
-  margin: 0 auto;
+  margin-left: auto;
+  margin-right: auto;
   padding-left: 40px;
   padding-right: 40px;
   margin-bottom: 95px;
@@ -1285,7 +1306,8 @@ textarea:focus::placeholder {
           box-sizing: border-box;
   width: 100%;
   max-width: 1414px;
-  margin: 0 auto;
+  margin-left: auto;
+  margin-right: auto;
   padding-left: 40px;
   padding-right: 40px;
   position: relative;
@@ -1468,7 +1490,8 @@ textarea:focus::placeholder {
           box-sizing: border-box;
   width: 100%;
   max-width: 1414px;
-  margin: 0 auto;
+  margin-left: auto;
+  margin-right: auto;
   padding-left: 40px;
   padding-right: 40px;
   display: -webkit-box;
@@ -1692,7 +1715,8 @@ textarea:focus::placeholder {
           box-sizing: border-box;
   width: 100%;
   max-width: 1414px;
-  margin: 0 auto;
+  margin-left: auto;
+  margin-right: auto;
   padding-left: 40px;
   padding-right: 40px;
 }
@@ -1894,27 +1918,72 @@ textarea:focus::placeholder {
 .content a:hover {
   color: #bc3324;
 }
+.event {
+  padding: 40px 0 150px;
+}
 .event__container {
   -webkit-box-sizing: border-box;
           box-sizing: border-box;
   width: 100%;
   max-width: 1414px;
-  margin: 0 auto;
+  margin-left: auto;
+  margin-right: auto;
   padding-left: 40px;
   padding-right: 40px;
+}
+.event__title {
+  margin: 0 0 60px;
+  font-family: "Lora", serif;
+  font-size: 40px;
+  font-weight: 500;
+  text-align: center;
+}
+.event__picture {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto 60px;
+}
+.event__img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 .event__content {
   -webkit-box-sizing: border-box;
           box-sizing: border-box;
+  width: 100%;
   max-width: 830px;
-  margin: 0 0 80px;
-  padding-left: 50px;
+  margin: 0 auto 80px;
 }
 .event__content h4:not(:first-child) {
   margin-top: 60px;
 }
 .event__content ol {
   margin-top: 60px;
+}
+.arrow {
+  -ms-flex-negative: 0;
+      flex-shrink: 0;
+  position: relative;
+  display: inline-block;
+  width: 92px;
+  height: 60px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: #1f1e1e;
+  font-size: 0;
+  text-decoration: none;
+  -webkit-transition: color 0.2s;
+  transition: color 0.2s;
+}
+.arrow:hover {
+  color: #bc3324;
+}
+.arrow__icon {
+  width: 100%;
+  height: 100%;
 }
 @media (max-width: 1659px) {
   .body {
@@ -1961,6 +2030,9 @@ textarea:focus::placeholder {
     min-height: 54px;
     font-size: 20px;
     line-height: 27px;
+  }
+  .article-card__info {
+    padding-right: 85px;
   }
   .listing {
     padding-left: 30px;
@@ -2017,6 +2089,27 @@ textarea:focus::placeholder {
   .event__container {
     padding-left: 30px;
     padding-right: 30px;
+  }
+  .arrow {
+    width: 67px;
+    height: 40px;
+  }
+}
+@media (max-width: 1169px) {
+  .article-card {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    max-width: 708px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .article-card__link {
+    width: 100%;
+  }
+  .article-card__info {
+    width: 100%;
   }
 }
 @media (max-width: 1019px) {
@@ -2159,6 +2252,24 @@ textarea:focus::placeholder {
     font-size: 16px;
     line-height: 22px;
   }
+  .article-card__info {
+    padding-right: 0;
+    padding-bottom: 60px;
+  }
+  .article-card__time {
+    margin-bottom: 15px;
+  }
+  .article-card__title {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  .article-card__description {
+    font-size: 14px;
+  }
+  .article-card__arrow.arrow {
+    right: 0;
+    bottom: 0;
+  }
   .listing {
     padding-left: 20px;
     padding-right: 20px;
@@ -2177,7 +2288,7 @@ textarea:focus::placeholder {
     width: calc((100% - 20px) / 2);
   }
   .reserve {
-    gap: 40px;
+    gap: 30px;
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "scheme" "legend" "checks" "order";
   }
@@ -2323,6 +2434,16 @@ textarea:focus::placeholder {
   .event__container {
     padding-left: 20px;
     padding-right: 20px;
+  }
+  .event__title {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+  .event__picture {
+    margin-bottom: 40px;
+  }
+  .event__content {
+    margin-bottom: 40px;
   }
 }
 @media (max-width: 649px) {

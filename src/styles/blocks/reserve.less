@@ -1,12 +1,11 @@
-
 .reserve {
-
     display: grid;
     box-sizing: border-box;
     width: 100%;
+    max-width: 1334px;
     min-width: 0;
     margin: 0 auto;
-    padding: 0 40px;
+    padding: 0;
 
     gap: 65px 11%;
     grid-template-columns: 405px minmax(0, 1fr);
@@ -14,7 +13,6 @@
     grid-template-areas:
         "checks scheme"
         "order legend";
-
 
     @media @bw1340 {
         gap: 65px 6.5%;
@@ -32,7 +30,7 @@
     }
 
     @media @bw768 {
-        gap: 40px;
+        gap: 30px;
         grid-template-columns: minmax(0, 1fr);
 
         grid-template-areas:
@@ -41,7 +39,6 @@
             "checks"
             "order";
     }
-
 
     &__checks {
         grid-area: checks;
@@ -64,7 +61,6 @@
         }
     }
 
-   
     &__check {
         margin-bottom: 10px;
 
@@ -73,7 +69,6 @@
         }
     }
 
-  
     &__scheme {
         grid-area: scheme;
         width: 100%;
@@ -82,12 +77,13 @@
     }
 
     &__scheme-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
-    max-width: 780px;
-    margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        max-width: 780px;
+        min-width: 0;
+        margin: 0 auto;
     }
 
     &__scheme-title {
@@ -113,8 +109,17 @@
     &__scheme-wrapper {
         position: relative;
         width: 100%;
+        max-width: 100%;
+        min-width: 0;
         margin: 0 auto;
         padding: 0;
+
+        svg {
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+        }
     }
 
     &__scene {
@@ -126,7 +131,6 @@
         margin: 0 auto;
     }
 
-   
     &__order {
         grid-area: order;
         display: flex;
@@ -179,7 +183,6 @@
         }
     }
 
-   
     &__total {
         margin-top: 25px;
         font-size: 20px;
@@ -208,7 +211,6 @@
         }
     }
 
-   
     &__submit {
         box-sizing: border-box;
         width: 100%;
@@ -232,9 +234,8 @@
         }
     }
 
-   
     &__legend {
-         grid-area: legend;
+        grid-area: legend;
         display: flex;
         flex-direction: column;
         align-items: flex-end;
@@ -242,6 +243,7 @@
         max-width: 780px;
         min-width: 0;
         margin: 0 auto;
+
         @media @bw768 {
             align-items: flex-start;
             text-align: left;

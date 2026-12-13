@@ -1,30 +1,76 @@
 <article class="article-card @@class">
 
-  <a href="#" class="article-card__link">
+    <a href="#" class="article-card__link">
 
-    <picture class="article-card__picture">
+        <picture class="article-card__picture">
+            <source
+                media="(max-width: 450px)"
+                type="image/webp"
+                srcset="@@img_webp"
+            />
 
-      <img src="@@img" alt="@@alt" class="article-card__img" />
-    </picture>
-  </a>
+            <source
+                media="(max-width: 450px)"
+                srcset="@@img"
+            />
 
-  <div class="article-card__info">
+            <source
+                media="(max-width: 1169px)"
+                type="image/webp"
+                srcset="@@img_tablet_webp"
+            />
 
-    <time datetime="@@datetime" class="article-card__time">@@time</time>
+            <source
+                media="(max-width: 1169px)"
+                srcset="@@img_tablet"
+            />
 
-    <a href="#" class="article-card__title-link">
+            <source
+                type="image/webp"
+                srcset="@@img_webp"
+            />
 
-      <h4 class="article-card__title">@@title</h4>
+            <img
+                src="@@img"
+                alt="@@alt"
+                class="article-card__img"
+            />
+        </picture>
 
-      <div class="article-card__arrow arrow">
-
-        <svg class="arrow__icon" width="92" height="62">
-          
-          <use xlink:href="assets/icons/symbols.svg#arrow"></use>
-        </svg>
-      </div>
     </a>
 
-    <p class="article-card__description">@@descr</p>
-  </div>
+    <div class="article-card__info">
+
+        <time
+            datetime="@@datetime"
+            class="article-card__time"
+        >
+            @@time
+        </time>
+
+        <a href="#" class="article-card__title-link">
+            <h4 class="article-card__title">
+                @@title
+            </h4>
+        </a>
+
+        <p class="article-card__description">
+            @@descr
+        </p>
+
+        <a href="#" class="article-card__arrow arrow"
+            aria-label="Читать статью">
+
+            <svg class="arrow__icon"
+                width="92"
+                height="62"
+                viewBox="0 0 92 62">
+
+                <use href="assets/icons/symbols.svg#arrow"></use>
+
+            </svg>
+        </a>
+
+    </div>
+
 </article>
